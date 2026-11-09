@@ -1,0 +1,10 @@
+{
+  "billableTokens" : 1088000,
+  "commitsRecorded" : 1,
+  "date" : "2026-11-09",
+  "providers" : {
+    "claude" : 7167768,
+    "codex" : 31384380
+  },
+  "totalTokens" : 38552148
+}
