@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="775" height="188" viewBox="0 0 775 188" role="img" aria-label="AI Token Usage 2026">
   <rect width="775" height="188" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
   <text x="18" y="24" fill="#f0f6fc" font-size="13" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">AI Token Grass · 2026</text>
-  <text x="757" y="24" text-anchor="end" fill="#39d353" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">4.55B tokens · 127 active days · 97d streak</text>
+  <text x="757" y="24" text-anchor="end" fill="#39d353" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">4.56B tokens · 127 active days · 97d streak</text>
   <text x="18" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Jan</text>
 <text x="88" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Feb</text>
 <text x="144" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Mar</text>
@@ -282,7 +282,7 @@
 <rect x="550" y="84" width="11" height="11" rx="2.5" fill="#0e4429" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-22: 59.6K tokens (Claude 59.6K)</title></rect>
 <rect x="550" y="98" width="11" height="11" rx="2.5" fill="#006d32" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-23: 3.1M tokens (Codex 3.1M, Claude 59.6K)</title></rect>
 <rect x="550" y="112" width="11" height="11" rx="2.5" fill="#0e4429" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-24: 59.5K tokens (Claude 59.5K)</title></rect>
-<rect x="550" y="126" width="11" height="11" rx="2.5" fill="#39d353" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-25: 74.0M tokens (Claude 74.0M)</title></rect>
+<rect x="550" y="126" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-25: 74.0M tokens (Claude 74.0M)</title></rect>
 <rect x="550" y="140" width="11" height="11" rx="2.5" fill="#006d32" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-26: 10.3M tokens (Claude 5.2M, Codex 5.2M)</title></rect>
 <rect x="564" y="56" width="11" height="11" rx="2.5" fill="#006d32" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-27: 13.4M tokens (Claude 12.7M, Codex 640.5K)</title></rect>
 <rect x="564" y="70" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-09-28: 27.4M tokens (Claude 26.9M, Codex 469.3K)</title></rect>
@@ -368,7 +368,7 @@
 <rect x="718" y="112" width="11" height="11" rx="2.5" fill="#39d353" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-17: 124.1M tokens (Codex 95.4M, Claude 28.7M)</title></rect>
 <rect x="718" y="126" width="11" height="11" rx="2.5" fill="#39d353" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-18: 193.2M tokens (Codex 185.4M, Claude 7.8M)</title></rect>
 <rect x="718" y="140" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-19: 25.2M tokens (Codex 14.4M, Claude 6.7M, Antigravity 4.1M)</title></rect>
-<rect x="732" y="56" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-20: 73.4M tokens (Codex 57.1M, Antigravity 16.2M, Claude 20.7K)</title></rect>
+<rect x="732" y="56" width="11" height="11" rx="2.5" fill="#39d353" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-20: 74.6M tokens (Codex 57.6M, Antigravity 17.1M, Claude 20.7K)</title></rect>
 <rect x="732" y="70" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-21: 0 tokens</title></rect>
 <rect x="732" y="84" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-22: 0 tokens</title></rect>
 <rect x="732" y="98" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-23: 0 tokens</title></rect>
@@ -381,7 +381,7 @@
 <rect x="746" y="98" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-30: 0 tokens</title></rect>
 <rect x="746" y="112" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-31: 0 tokens</title></rect>
 
-  <text x="18" y="172" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Claude 2.57B · Codex 1.96B · Antigravity 20.3M</text>
+  <text x="18" y="172" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Claude 2.57B · Codex 1.96B · Antigravity 21.2M</text>
 <text x="649" y="172" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Less</text>
 <rect x="675" y="164" width="9" height="9" rx="2" fill="#161b22"/>
 <rect x="687" y="164" width="9" height="9" rx="2" fill="#0e4429"/>
