@@ -368,7 +368,7 @@
 <rect x="718" y="112" width="11" height="11" rx="2.5" fill="#39d353" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-17: 124.1M tokens (Codex 95.4M, Claude 28.7M)</title></rect>
 <rect x="718" y="126" width="11" height="11" rx="2.5" fill="#39d353" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-18: 193.2M tokens (Codex 185.4M, Claude 7.8M)</title></rect>
 <rect x="718" y="140" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-19: 25.2M tokens (Codex 14.4M, Claude 6.7M, Antigravity 4.1M)</title></rect>
-<rect x="732" y="56" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-20: 67.4M tokens (Codex 52.0M, Antigravity 15.4M, Claude 20.7K)</title></rect>
+<rect x="732" y="56" width="11" height="11" rx="2.5" fill="#26a641" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-20: 73.4M tokens (Codex 57.1M, Antigravity 16.2M, Claude 20.7K)</title></rect>
 <rect x="732" y="70" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-21: 0 tokens</title></rect>
 <rect x="732" y="84" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-22: 0 tokens</title></rect>
 <rect x="732" y="98" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-23: 0 tokens</title></rect>
@@ -381,7 +381,7 @@
 <rect x="746" y="98" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-30: 0 tokens</title></rect>
 <rect x="746" y="112" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.05" stroke-width="0.5"><title>2026-12-31: 0 tokens</title></rect>
 
-  <text x="18" y="172" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Claude 2.57B · Codex 1.95B · Antigravity 19.5M</text>
+  <text x="18" y="172" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Claude 2.57B · Codex 1.96B · Antigravity 20.3M</text>
 <text x="649" y="172" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Less</text>
 <rect x="675" y="164" width="9" height="9" rx="2" fill="#161b22"/>
 <rect x="687" y="164" width="9" height="9" rx="2" fill="#0e4429"/>
