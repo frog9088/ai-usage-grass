@@ -1,11 +1,11 @@
 {
-  "billableTokens" : 9267004,
+  "billableTokens" : 9395931,
   "commitsRecorded" : 1,
   "date" : "2026-12-20",
   "providers" : {
     "antigravity" : 32077384,
     "claude" : 41682,
-    "codex" : 323133627
+    "codex" : 332047212
   },
-  "totalTokens" : 355252693
+  "totalTokens" : 364166278
 }
