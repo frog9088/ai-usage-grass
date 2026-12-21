@@ -1,14 +1,14 @@
 {
   "activeDays" : 129,
-  "billableTokens" : 127415029,
+  "billableTokens" : 127914560,
   "currentStreak" : 99,
   "longestStreak" : 99,
   "providers" : {
     "antigravity" : 89398591,
     "claude" : 2604936294,
-    "codex" : 2590041081
+    "codex" : 2610327464
   },
-  "totalTokens" : 5284375966,
-  "updatedAt" : "2026-12-21T17:38:33Z",
+  "totalTokens" : 5304662349,
+  "updatedAt" : "2026-12-21T18:38:33Z",
   "year" : 2026
 }
