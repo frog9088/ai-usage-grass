@@ -55,6 +55,7 @@
   <clipPath id="c353"><rect x="732" y="56" width="11" height="11" rx="2.5"/></clipPath>
   <clipPath id="c354"><rect x="732" y="70" width="11" height="11" rx="2.5"/></clipPath>
   <clipPath id="c355"><rect x="732" y="84" width="11" height="11" rx="2.5"/></clipPath>
+  <clipPath id="c356"><rect x="732" y="98" width="11" height="11" rx="2.5"/></clipPath>
 </defs>
 
   <rect width="775" height="192" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
@@ -429,7 +430,7 @@
 <g><title>2026-12-20: 430.9M tokens (Codex 398.7M, Antigravity 32.1M, Claude 62.3K)</title><rect x="732" y="56" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="732" y="56" width="11" height="11" rx="2.5" fill="#10B981" fill-opacity="0.98"/><g clip-path="url(#c353)"><rect x="732.00" y="64.40" width="10.18" height="2.6" fill="#10B981" fill-opacity="0.98"/><rect x="742.18" y="64.40" width="0.82" height="2.6" fill="#B69CFF" fill-opacity="0.98"/><rect x="743.00" y="64.40" width="0.80" height="2.6" fill="#E07A5F" fill-opacity="0.98"/></g><rect x="732" y="56" width="11" height="11" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/></g>
 <g><title>2026-12-21: 341.0M tokens (Codex 275.2M, Antigravity 34.3M, Claude 31.4M)</title><rect x="732" y="70" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="732" y="70" width="11" height="11" rx="2.5" fill="#10B981" fill-opacity="0.98"/><g clip-path="url(#c354)"><rect x="732.00" y="78.40" width="8.88" height="2.6" fill="#10B981" fill-opacity="0.98"/><rect x="740.88" y="78.40" width="1.11" height="2.6" fill="#B69CFF" fill-opacity="0.98"/><rect x="741.99" y="78.40" width="1.01" height="2.6" fill="#E07A5F" fill-opacity="0.98"/></g><rect x="732" y="70" width="11" height="11" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/></g>
 <g><title>2026-12-22: 163.5M tokens (Codex 95.9M, Antigravity 35.3M, Claude 32.4M)</title><rect x="732" y="84" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="732" y="84" width="11" height="11" rx="2.5" fill="#10B981" fill-opacity="0.98"/><g clip-path="url(#c355)"><rect x="732.00" y="92.40" width="6.45" height="2.6" fill="#10B981" fill-opacity="0.98"/><rect x="738.45" y="92.40" width="2.38" height="2.6" fill="#B69CFF" fill-opacity="0.98"/><rect x="740.82" y="92.40" width="2.18" height="2.6" fill="#E07A5F" fill-opacity="0.98"/></g><rect x="732" y="84" width="11" height="11" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/></g>
-<g><title>2026-12-23: 4.6M tokens (Claude 4.6M)</title><rect x="732" y="98" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="732" y="98" width="11" height="11" rx="2.5" fill="#E07A5F" fill-opacity="0.52" stroke="#ffffff" stroke-opacity="0.07" stroke-width="0.5"/></g>
+<g><title>2026-12-23: 4.8M tokens (Claude 4.6M, Antigravity 159.0K)</title><rect x="732" y="98" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="732" y="98" width="11" height="11" rx="2.5" fill="#E07A5F" fill-opacity="0.52"/><g clip-path="url(#c356)"><rect x="732.00" y="106.40" width="10.63" height="2.6" fill="#E07A5F" fill-opacity="0.98"/><rect x="742.63" y="106.40" width="0.80" height="2.6" fill="#B69CFF" fill-opacity="0.98"/></g><rect x="732" y="98" width="11" height="11" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/></g>
 <rect x="732" y="112" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2026-12-24: 0 tokens</title></rect>
 <rect x="732" y="126" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2026-12-25: 0 tokens</title></rect>
 <rect x="732" y="140" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2026-12-26: 0 tokens</title></rect>
@@ -441,7 +442,7 @@
 
   <circle cx="22" cy="170.5" r="3.5" fill="#10B981"/><text x="29" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Codex 2.67B</text>
 <circle cx="107" cy="170.5" r="3.5" fill="#E07A5F"/><text x="114" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Claude 2.64B</text>
-<circle cx="198" cy="170.5" r="3.5" fill="#B69CFF"/><text x="205" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Antigravity 105.8M</text>
+<circle cx="198" cy="170.5" r="3.5" fill="#B69CFF"/><text x="205" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Antigravity 105.9M</text>
 <text x="649" y="174" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Less</text>
 <rect x="675" y="166" width="9" height="9" rx="2" fill="#161b22" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/>
 <rect x="687" y="166" width="9" height="9" rx="2" fill="#161b22"/><rect x="687" y="166" width="9" height="9" rx="2" fill="#10B981" fill-opacity="0.30"/>
