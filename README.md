@@ -42,4 +42,4 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | 2026-12-12 | 111.0M | Codex 106.7M, Claude 4.3M |
 | 2026-12-11 | 60.4K | Claude 60.4K |
 
-_Last synced: 2026-12-23T19:51:40Z_
+_Last synced: 2026-12-23T19:51:59Z_
