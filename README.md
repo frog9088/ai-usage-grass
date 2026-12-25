@@ -9,8 +9,8 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 
 | Metric | Value |
 | --- | --- |
-| Total Tokens | **5.61B** (`5609256204`) |
-| Billable Tokens (Input + Output) | **145.5M** |
+| Total Tokens | **5.61B** (`5612033973`) |
+| Billable Tokens (Input + Output) | **145.8M** |
 | Active Days | **133** |
 | Current Streak | **103 days** |
 | Longest Streak | **103 days** |
@@ -21,13 +21,13 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | --- | ---: | ---: |
 | Codex | 2.77B | 49.4% |
 | Claude | 2.65B | 47.3% |
-| Antigravity | 184.9M | 3.3% |
+| Antigravity | 187.6M | 3.3% |
 
 ## Recent Activity
 
 | Date | Total Tokens | Providers |
 | --- | ---: | --- |
-| 2026-12-26 | 239.5K | Antigravity 218.8K, Claude 20.7K |
+| 2026-12-26 | 3.0M | Antigravity 3.0M, Claude 20.7K |
 | 2026-12-25 | 483.5K | Antigravity 442.1K, Claude 41.4K |
 | 2026-12-24 | 106.8M | Codex 57.1M, Antigravity 40.1M, Claude 9.5M |
 | 2026-12-23 | 86.0M | Codex 42.0M, Antigravity 38.3M, Claude 5.7M |
@@ -42,4 +42,4 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | 2026-12-14 | 38.1M | Claude 38.1M |
 | 2026-12-13 | 19.9K | Claude 19.9K |
 
-_Last synced: 2026-12-25T17:07:53Z_
+_Last synced: 2026-12-25T19:37:53Z_
