@@ -9,7 +9,7 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 
 | Metric | Value |
 | --- | --- |
-| Total Tokens | **5.83B** (`5830855516`) |
+| Total Tokens | **5.83B** (`5830875462`) |
 | Billable Tokens (Input + Output) | **151.2M** |
 | Active Days | **134** |
 | Current Streak | **104 days** |
@@ -42,4 +42,4 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | 2026-12-15 | 262.7M | Codex 240.4M, Claude 22.3M |
 | 2026-12-14 | 38.1M | Claude 38.1M |
 
-_Last synced: 2026-12-27T08:10:58Z_
+_Last synced: 2026-12-27T09:10:58Z_
