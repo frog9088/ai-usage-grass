@@ -5,23 +5,15 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 
 ![AI Token Grass](./ai-usage-grass.svg)
 
-## 2026 Summary
+## 2027 Summary
 
 | Metric | Value |
 | --- | --- |
-| Total Tokens | **6.36B** (`6364611524`) |
-| Billable Tokens (Input + Output) | **177.0M** |
-| Active Days | **138** |
-| Current Streak | **108 days** |
-| Longest Streak | **108 days** |
-
-## By Provider (2026)
-
-| Provider | Tokens | Share |
-| --- | ---: | ---: |
-| Codex | 3.41B | 53.5% |
-| Claude | 2.69B | 42.3% |
-| Antigravity | 267.0M | 4.2% |
+| Total Tokens | **0** (`0`) |
+| Billable Tokens (Input + Output) | **0** |
+| Active Days | **0** |
+| Current Streak | **13 days** |
+| Longest Streak | **13 days** |
 
 ## Recent Activity
 
@@ -40,6 +32,5 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | 2026-12-21 | 341.0M | Codex 275.2M, Antigravity 34.3M, Claude 31.4M |
 | 2026-12-20 | 430.9M | Codex 398.7M, Antigravity 32.1M, Claude 62.3K |
 | 2026-12-19 | 25.2M | Codex 14.4M, Claude 6.7M, Antigravity 4.1M |
-| 2026-12-18 | 193.2M | Codex 185.4M, Claude 7.8M |
 
-_Last synced: 2026-12-31T10:40:45Z_
+_Last synced: 2026-12-31T15:10:45Z_
