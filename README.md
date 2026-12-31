@@ -1,6 +1,6 @@
 # AI Token Grass
 
-Daily aggregate AI token usage synced automatically from [CodexIsland](https://github.com/frog9088/codex-island).
+Daily aggregate AI token usage synced automatically from [OrbitBar](https://github.com/frog9088/orbitbar).
 Only aggregate daily token totals are recorded — no prompts, transcripts, or file paths.
 
 ![AI Token Grass](./ai-usage-grass.svg)
