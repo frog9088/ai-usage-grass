@@ -41,4 +41,4 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | 2026-12-20 | 430.9M | Codex 398.7M, Antigravity 32.1M, Claude 62.3K |
 | 2026-12-19 | 25.2M | Codex 14.4M, Claude 6.7M, Antigravity 4.1M |
 
-_Last synced: 2026-12-31T20:01:13Z_
+_Last synced: 2026-12-31T20:03:24Z_
