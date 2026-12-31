@@ -5,7 +5,7 @@
 
   <rect width="775" height="192" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
   <text x="18" y="24" fill="#f0f6fc" font-size="13" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">AI Token Grass · 2027</text>
-  <text x="757" y="24" text-anchor="end" fill="#e6edf3" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">58.3M tokens · 1 active days · 14d streak</text>
+  <text x="757" y="24" text-anchor="end" fill="#e6edf3" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">59.1M tokens · 1 active days · 14d streak</text>
   <text x="18" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Jan</text>
 <text x="88" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Feb</text>
 <text x="144" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Mar</text>
@@ -19,7 +19,7 @@
 <text x="634" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Nov</text>
 <text x="690" y="48" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Dec</text>
 
-  <g><title>2027-01-01: 58.3M tokens (Codex 58.3M, Claude 19.7K)</title><rect x="18" y="126" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="18" y="126" width="11" height="11" rx="2.5" fill="#10B981" fill-opacity="0.76"/><g clip-path="url(#c0)"><rect x="18.00" y="134.40" width="11.00" height="2.6" fill="#10B981" fill-opacity="0.98"/><rect x="29.00" y="134.40" width="0.80" height="2.6" fill="#E07A5F" fill-opacity="0.98"/></g><rect x="18" y="126" width="11" height="11" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/></g>
+  <g><title>2027-01-01: 59.1M tokens (Codex 59.0M, Claude 19.7K)</title><rect x="18" y="126" width="11" height="11" rx="2.5" fill="#161b22"/><rect x="18" y="126" width="11" height="11" rx="2.5" fill="#10B981" fill-opacity="0.76"/><g clip-path="url(#c0)"><rect x="18.00" y="134.40" width="11.00" height="2.6" fill="#10B981" fill-opacity="0.98"/><rect x="29.00" y="134.40" width="0.80" height="2.6" fill="#E07A5F" fill-opacity="0.98"/></g><rect x="18" y="126" width="11" height="11" rx="2.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/></g>
 <rect x="18" y="140" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2027-01-02: 0 tokens</title></rect>
 <rect x="32" y="56" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2027-01-03: 0 tokens</title></rect>
 <rect x="32" y="70" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2027-01-04: 0 tokens</title></rect>
@@ -385,7 +385,7 @@
 <rect x="746" y="112" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2027-12-30: 0 tokens</title></rect>
 <rect x="746" y="126" width="11" height="11" rx="2.5" fill="#161b22" stroke="#ffffff" stroke-opacity="0.04" stroke-width="0.5"><title>2027-12-31: 0 tokens</title></rect>
 
-  <circle cx="22" cy="170.5" r="3.5" fill="#10B981"/><text x="29" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Codex 58.3M</text>
+  <circle cx="22" cy="170.5" r="3.5" fill="#10B981"/><text x="29" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Codex 59.0M</text>
 <circle cx="107" cy="170.5" r="3.5" fill="#E07A5F"/><text x="114" y="174" fill="#c9d1d9" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Claude 19.7K</text>
 <text x="649" y="174" fill="#8b949e" font-size="10" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Less</text>
 <rect x="675" y="166" width="9" height="9" rx="2" fill="#161b22" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.5"/>
