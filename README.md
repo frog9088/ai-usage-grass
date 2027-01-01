@@ -12,8 +12,8 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | Total Tokens | **131.4M** (`131373132`) |
 | Billable Tokens (Input + Output) | **1.8M** |
 | Active Days | **1** |
-| Current Streak | **14 days** |
-| Longest Streak | **14 days** |
+| Current Streak | **13 days** |
+| Longest Streak | **13 days** |
 
 ## By Provider (2027)
 
@@ -39,6 +39,5 @@ Only aggregate daily token totals are recorded — no prompts, transcripts, or f
 | 2026-12-22 | 163.5M | Codex 95.9M, Antigravity 35.3M, Claude 32.4M |
 | 2026-12-21 | 341.0M | Codex 275.2M, Antigravity 34.3M, Claude 31.4M |
 | 2026-12-20 | 430.9M | Codex 398.7M, Antigravity 32.1M, Claude 62.3K |
-| 2026-12-19 | 25.2M | Codex 14.4M, Claude 6.7M, Antigravity 4.1M |
 
-_Last synced: 2027-01-01T10:39:21Z_
+_Last synced: 2027-01-01T15:09:21Z_
